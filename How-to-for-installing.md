@@ -5,3 +5,8 @@ https://docs.microsoft.com/en-us/powershell/module/packagemanagement/?view=power
 
 https://stackoverflow.com/questions/3079346/how-to-reference-net-assemblies-using-powershell
 
+
+https://www.red-gate.com/simple-talk/sysadmin/powershell/managing-packages-using-windows-powershell/
+
+
+
