@@ -8,14 +8,21 @@ Note: This information is draft.
 
 ```pwsh
 Import-Module .\PSXmlRpcClient\PSXmlRpcClient -Force
-$appServer= $([url]]"http://localhost:9191/rpc/api/xmlrpc")
+
+$appServer= $([uri]"http://localhost:9191/rpc/api/xmlrpc")
+
+$auth="xtoken"
+
 try {
-     $r = Invoke-XmlRpcRequest -ServerUri $appServer  -MethodName  "api.getConfigValue"  -Params $('herbert', "auth.webservices.auth-token")
+     $r = Invoke-XmlRpcRequest -ServerUri $appServer  -MethodName  "api.getConfigValue"  -Params $($auth, "auth.webservices.auth-token")
      if ($r.faultCode -and  $r.faultstring ) {
-         Write-Error -message $r.faultstring
          throw $r.faultstring
      }
 }
+
+catch { Write-Error -message $r.faultstring }
+
+finally { Write-Host $r }
 ```
 
 ## Powershell Binary lib installation information
