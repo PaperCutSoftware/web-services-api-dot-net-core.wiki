@@ -3,7 +3,7 @@
 
 | Name | URL | Comments |
 |------|-----|----------|
-|Kveer.XmlRPC | https://www.nuget.org/packages/Kveer.XmlRPC/ | Recently updated, no changes to old required |
+|Kveer.XmlRPC | https://www.nuget.org/packages/Kveer.XmlRPC/ | Recently updated, no changes to old code required (.NET Core port of Cook lib) |
 
 
 NOTE: Developer will need to install the [.NET Core SDK](https://www.microsoft.com/net/download/),
