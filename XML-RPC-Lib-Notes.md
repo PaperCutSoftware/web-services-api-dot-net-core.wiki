@@ -3,7 +3,7 @@
 
 | Name | URL | Comments |
 |------|-----|----------|
-|Kveer.XmlRPC | https://www.nuget.org/packages/Kveer.XmlRPC/ | Recently updated |
+|Kveer.XmlRPC | https://www.nuget.org/packages/Kveer.XmlRPC/ | Recently updated, no changes to old required |
 
 
 NOTE: Developer will need to install the [.NET Core SDK](https://www.microsoft.com/net/download/),
