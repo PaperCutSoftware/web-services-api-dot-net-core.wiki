@@ -18,3 +18,4 @@ This example needs PaperCut NG 19.2.3 or above and was tested with .NET Core SDK
 5. Copy PaperCut supplied files into your project
     * Linux and MacOS `cp  ~papercut/server/examples/webservices/csharp/* .`
     * Windows `cp 'C:\Program Files\PaperCut MF\server\examples\webservices\csharp\*' .`
+6. `dotnet run`
