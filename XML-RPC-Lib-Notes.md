@@ -11,7 +11,7 @@ which provides the `dotnet` command-line tool.
 
 This example seems to work (tested with PaperCut NG 19.2.2 and .NET Core SDK 3.1 on Linux and Windows 10)
 
-1. Install .NET Core (tested on 3.1)
+1. Install [.NET Core SDK](https://dotnet.microsoft.com/download) (tested on 3.1)
 2. `dotnet new console --name dot-net-test`
 3. `cd dot-net-test/`
 4. `dotnet add package Kveer.XmlRPC --version 1.1.1`
