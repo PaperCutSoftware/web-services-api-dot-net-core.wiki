@@ -12,15 +12,14 @@ which provides the `dotnet` command-line tool.
 This example seems to work (tested with PaperCut NG 19.2.2 and .NET Core SDK 3.1 on Linux and Windows 10)
 
 1. Install .NET Core (tested on 3.1)
-2. `mkdir dot-net-test`
+2. `dotnet new console --name dot-net-test`
 3. `cd dot-net-test/`
-4. `dotnet new console`
-5. `dotnet add package Kveer.XmlRPC --version 1.1.1`
-6. Copy PaperCut supplied files into your project
+4. `dotnet add package Kveer.XmlRPC --version 1.1.1`
+5. Copy PaperCut supplied files into your project
     * Linux and MacOS `cp  ~papercut/server/examples/webservices/csharp/* .`
     * Windows `cp 'C:\Program Files\PaperCut MF\server\examples\webservices\csharp\*' .`
-7. `mv Example.cs  Program.cs`
-8. Fix build problems in ServerCommandProxy.cs
+6. `mv Example.cs  Program.cs`
+7. Fix build problems in ServerCommandProxy.cs
 
 ```
 	/// <summary>
